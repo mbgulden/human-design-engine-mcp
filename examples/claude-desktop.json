@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "human-design-engine": {
+      "url": "https://mcp.humandesignengine.com/sse",
+      "headers": { "Authorization": "Bearer <your verified key>" }
+    }
+  }
+}
