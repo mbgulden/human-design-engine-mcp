@@ -2,7 +2,7 @@
 # Thin shell only: the server is hosted, not built from this repo.
 name: human-design-engine
 displayName: Human Design Engine
-description: Exact Human Design chart calculation for your AI agent — 26 MCP tools (natal, transits, synastry, bodygraph, reference), free tier 250 units/month.
+description: Exact Human Design chart calculation for your AI agent — 17 MCP tools with no key (15 units/day, 100/month), all 26 tools with a free key (450 units/month), Plus 3,000/month.
 homepage: https://mcp.humandesignengine.com/
 license: MIT
 startCommand:
@@ -13,6 +13,4 @@ startCommand:
     properties:
       apiKey:
         type: string
-        description: Verified API key (Bearer) from https://mcp.humandesignengine.com/
-    required:
-      - apiKey
+        description: Optional verified API key (Bearer) from https://mcp.humandesignengine.com/ — omit for anonymous 17 tools (15 units/day, 100/month); free key unlocks 26 tools at 450 units/month

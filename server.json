@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.mbgulden/human-design-engine",
   "title": "Human Design Engine",
-  "description": "Exact Human Design chart calculation for your AI agent: 26 MCP tools, free tier.",
-  "version": "1.0.0",
+  "description": "Exact Human Design chart calculation for your AI agent: 17 tools with no key (15 units/day, 100/month), all 26 tools with a free key (450 units/month).",
+  "version": "1.1.0",
   "websiteUrl": "https://mcp.humandesignengine.com/",
   "repository": {
     "url": "https://github.com/mbgulden/human-design-engine-mcp",
@@ -16,8 +16,8 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer <your verified API key> from https://mcp.humandesignengine.com/",
-          "isRequired": true,
+          "description": "Optional. No key: 17 anonymous tools, 15 units/day, 100/month. Bearer <verified API key> from https://mcp.humandesignengine.com/ unlocks all 26 tools, 450 units/month free, 3,000/month on Plus.",
+          "isRequired": false,
           "isSecret": true
         }
       ]
@@ -28,7 +28,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer <your verified API key> from https://mcp.humandesignengine.com/",
+          "description": "Bearer <your verified API key> from https://mcp.humandesignengine.com/ (SSE needs a key; streamable HTTP works with no key for 17 tools, 15 units/day, 100/month)",
           "isRequired": true,
           "isSecret": true
         }
