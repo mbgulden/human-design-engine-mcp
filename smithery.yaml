@@ -7,7 +7,7 @@ homepage: https://mcp.humandesignengine.com/
 license: MIT
 startCommand:
   type: url
-  url: https://mcp.humandesignengine.com/sse
+  url: https://mcp.humandesignengine.com/mcp
   configSchema:
     type: object
     properties:

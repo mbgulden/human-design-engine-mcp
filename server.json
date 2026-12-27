@@ -11,6 +11,18 @@
   },
   "remotes": [
     {
+      "type": "streamable-http",
+      "url": "https://mcp.humandesignengine.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <your verified API key> from https://mcp.humandesignengine.com/",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    },
+    {
       "type": "sse",
       "url": "https://mcp.humandesignengine.com/sse",
       "headers": [

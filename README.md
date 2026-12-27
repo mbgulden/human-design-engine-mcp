@@ -10,6 +10,7 @@ are not licensed by this repository.
 
 ## Hosted endpoint (live)
 
+- MCP streamable HTTP: 
 - MCP over SSE: `https://mcp.humandesignengine.com/sse`
 - 26 tools: natal charts, transits, synastry/relationship, bodygraph,
   gate/channel/center reference lookups, and more (`tools/list` is the
@@ -27,7 +28,7 @@ curl -X POST https://api.humandesignengine.com/v1/keys/register \
 {
   "mcpServers": {
     "human-design-engine": {
-      "url": "https://mcp.humandesignengine.com/sse",
+      "url": "https://mcp.humandesignengine.com/mcp",
       "headers": { "Authorization": "Bearer <your verified key>" }
     }
   }
