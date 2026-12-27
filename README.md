@@ -10,7 +10,7 @@ are not licensed by this repository.
 
 ## Hosted endpoint (live)
 
-- MCP streamable HTTP: 
+- MCP streamable HTTP: `https://mcp.humandesignengine.com/mcp`
 - MCP over SSE: `https://mcp.humandesignengine.com/sse`
 - 26 tools: natal charts, transits, synastry/relationship, bodygraph,
   gate/channel/center reference lookups, and more (`tools/list` is the
