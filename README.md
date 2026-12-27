@@ -28,9 +28,11 @@ curl -X POST https://api.humandesignengine.com/v1/keys/register \
 {
   "mcpServers": {
     "human-design-engine": {
-      "url": "https://mcp.humandesignengine.com/mcp",
-      "headers": { "Authorization": "Bearer <your verified key>" }
+      "url": "https://mcp.humandesignengine.com/mcp"
     }
+    // no key: 17 tools, 15 units/day, 100/month. Free key: add
+    // "headers": { "Authorization": "Bearer <your verified key>" }
+    // for all 26 tools, 450 units/month.
   }
 }
 ```
@@ -39,15 +41,18 @@ Keep the key server-side, never in browser code.
 
 ## Metering and pricing
 
-One unit meter shared with the REST API, charged before a tool runs:
-1 unit a standard call, 5 units a heavy call (relationship/synastry,
-composite, penta, transits, batch, reports). Hard stop at the monthly
-cap; per-minute rate limit by tier.
+Anonymous: 1 unit a standard call, 3 units a heavy call (relationship,
+composite, chart with transits), hard stop at 15 units a day and 100
+units a month. Keyed: one unit meter shared with the REST API, charged
+before a tool runs: 1 unit a standard call, 5 units a heavy call
+(relationship/synastry, composite, penta, transits, batch, reports).
+Hard stop at the monthly cap; per-minute rate limit by tier.
 
 | Plan | Price | Included | Rate |
 |---|---|---|---|
-| Free | $0 | 250 units/month | 100/min |
-| Plus | $7/month | 1,000 units/month | 250/min |
+| Anonymous (no key) | $0 | 17 tools, 15 units/day, 100 units/month | 10 units/min |
+| Free key | $0 | 26 tools, 450 units/month | 100/min |
+| Plus | $7/month | 3,000 units/month | 250/min |
 | Builder | $49/month | 10,000 units/month | 500/min |
 | Growth | $199/month | 50,000 units/month | 1,000/min |
 
